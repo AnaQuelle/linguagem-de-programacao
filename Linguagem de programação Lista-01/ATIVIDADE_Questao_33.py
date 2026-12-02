@@ -1,0 +1,6 @@
+tempo_do_servidor1 = float(input("digite o tempo do servidor 1:"))
+tempo_do_servidor2 = float(input("digite o tempo do servidor 2:"))
+tempo_do_servidor3 = float(input("digite o tempo do servidor 3:"))
+tempo_do_servidor4 = float(input("digite o tempo do servidor 4:"))
+menor = min(tempo_do_servidor1, tempo_do_servidor2, tempo_do_servidor3, tempo_do_servidor4)
+print("o menor tempo de resposta é:", menor, "ms")
